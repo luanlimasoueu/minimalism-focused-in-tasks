@@ -1,3 +1,109 @@
+[English](#english) · [Português](#portugues)
+
+<a id="english"></a>
+
+# Task-centered minimalism
+
+A foundation for turning interface references into user journeys and screen specifications with AI.
+
+**Priority following the v0.2 review:** shorten the time to the first reviewable screen and demonstrate decisions specific to the business. Feedback and criteria for the next delivery are recorded in the [direction review](revisao-de-direcao.md).
+
+**v0.2 implementation:** a [lab for two businesses](index.html), [implementation and tests](melhorias-v2.md), structured contracts, and a traceability panel. To run: `npm ci`, `npm run dev`, then open `http://127.0.0.1:4174/`.
+
+**Available screens:** [custom furniture workshop](pilotos/marcenaria/prototipo/README.md), [grocery store](pilotos/supermercado/prototipo/README.md), and [historical v1 workshop screenshots](pilotos/marcenaria/evidencias/index.html). Current screenshots and results are stored in [evidence by test run](evidencias/README.md).
+
+The intended result is an interface that helps people complete their task with enough information, controls, and feedback. The amount of whitespace or the number of components does not, by itself, demonstrate simplicity.
+
+## Proposed differentiator
+
+**Make task-centered minimalism an explicit, verifiable method.**
+
+Each screen identifies who uses it, the task to complete, and the purpose of its elements. Deliverables include rationales, observable criteria, and a record of what was checked, what needs adjustment, and what still requires testing.
+
+**Person → task → screen → element → rationale → source → criterion → evidence.**
+
+Business context and style provide identity and direction. UI/UX research informs the choices. Each element's contribution to the task guides the review. See the [commitments and examples behind the proposed differentiator](proposta.md#diferencial-proposto).
+
+## Documentation
+
+The supporting documents linked below are currently in Portuguese.
+
+| Document | Contents |
+| --- | --- |
+| [Direction review](revisao-de-direcao.md) | Feedback about delivery time and conventional screens, priorities, and criteria for the next delivery |
+| [Project proposal](proposta.md) | Vision, proposed differentiator, inputs, responsibilities, workflow, deliverables, and evaluation criteria |
+| [Instructions for AI](workflow.md) | Analysis, research, component selection, and specification procedure |
+| [Free UI/UX sources](fontes-ui-ux.md) | Reference sites and a research protocol with traceability |
+| [Screen template](templates/tela.md) | Structure for documenting each screen and its states |
+| [Research on 12 GitHub projects](pesquisa-github.md) | Evidence, overlaps with the method, limitations, and implementation opportunities |
+| [Project licenses](licencas.md) | Verified licenses, permissions, reuse conditions, and scope for each project |
+| [Selection of 20 projects](top-20-projetos.md) | Study priorities, findings, licenses, and overlaps with the proposed differentiator |
+| [Traceability verification](verificacao-rastreabilidade.md) | How to check people, tasks, screens, elements, sources, criteria, and evidence |
+| [Findings and proposals](achados-e-propostas.md) | Precedents, decisions, hypotheses, and open questions |
+| [Workflow integrations](integracoes-workflow.md) | How the 20 projects could fit each stage, with inputs, outputs, dependencies, and implementation phases |
+| [Integration evaluation template](templates/execucao-integracao.md) | Tools, versions, artifacts, findings, and evidence for each evaluation |
+| [Validation plan](plano-de-validacao.md) | Comparison conditions, task testing, traceability, controlled changes, and decision criteria |
+| [Fictional pilot brief](pilotos/marcenaria/brief.md) | Custom furniture workshop case with rules, scenarios, and six essential criteria |
+| [Pilot report template](templates/relatorio-piloto.md) | Runs, evidence, sessions, effort, and results |
+
+## How to use
+
+1. Provide images, videos, or files the AI can access. File names do not replace visual inspection. For links, the AI must be able to open the content.
+2. Fill in the context below. Record unknown information as pending.
+3. Use the [analysis instructions](workflow.md) alongside the references.
+4. Request a journey map and a specification for each screen using the [template](templates/tela.md).
+5. Review pending business decisions before implementing the affected flows.
+
+To supplement your references, use the [free UI/UX source catalog](fontes-ui-ux.md). It covers usability guidance, patterns, components, accessibility, PWAs, and visual galleries, with research rules for the AI.
+
+```text
+Product and industry:
+Desired style (e.g., warm, restrained, editorial):
+Audience and roles:
+Customer's main task:
+What the product must let people do:
+Expected business outcome:
+Channels: desktop web / mobile web / PWA / native app
+References and what matters in each:
+Existing brand, tokens, and components:
+Confirmed rules and integrations:
+Known constraints:
+```
+
+You can start with references and a business description. The AI should analyze the available information, propose hypotheses, and ask only about missing information that prevents a meaningful decision.
+
+## What you define and what the AI proposes
+
+You define the industry, style, audience, and desired outcome. You do not need to select components or map the entire journey beforehand. References help communicate preferences but are optional when enough context is available.
+
+The AI proposes the journey, required screens, components, hierarchy, copy, states, and channel adaptations. It can then use the specifications to design or implement the screens, depending on the available tools and requested deliverable.
+
+Task-centered minimalism remains a criterion across styles: every element should support action, decision-making, understanding, or recovery from a problem. Appearance can vary between businesses; this criterion remains.
+
+Example request:
+
+> Create the experience for a custom furniture workshop. I want a warm style with natural tones and readable typography. Customers need to explore projects and request a quote using references for their space. Propose the journey and components for desktop and mobile web, assessing whether a PWA adds value. Apply task-centered minimalism. Explain the choices and design the screens with the available tools. Record unknown business rules as pending decisions.
+
+## Deliverables
+
+- Reference inventory with traceable observations.
+- Journeys by role, including success paths, alternatives, and recovery.
+- Selected patterns and rationales tied to tasks.
+- Component inventory with variants, states, and screens where each is used.
+- Screen specifications covering content, actions, states, and channel adaptations.
+- Screen designs or implementations, when requested and supported by the available tools.
+- Pending decisions and acceptance criteria.
+
+The workflow shares principles, tokens, and components where appropriate. Journeys depend on the business: recurring grocery shopping and requesting a custom furniture project require different sequences and information.
+
+## Current status
+
+This repository contains method documentation, two navigable web prototypes for fictional businesses, structured contracts, a traceability panel, independent themes, and reproducible tests. See the [v0.2 implementation report](melhorias-v2.md) and [evidence](evidencias/README.md). There is no generation platform, model integration, or completed A/B/C comparison yet. The screens and `telas-dos-videos.zip` mentioned in the conversation are not present in this directory and have not been analyzed.
+
+---
+
+<a id="portugues"></a>
+
 # Minimalismo centrado em tarefas
 
 Base para transformar referências de interface em jornadas e especificações de telas com IA.
