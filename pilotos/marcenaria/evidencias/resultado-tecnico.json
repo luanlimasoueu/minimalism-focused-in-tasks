@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-26T15:14:08.647Z",
+  "browser": "159.0.8154.113",
+  "checks": [
+    "ACE-MAR-01: conclusão sem foto; ACE-MAR-03: edição e preservação; ACE-MAR-04: campos obrigatórios; processamento sem segundo envio.",
+    "ACE-MAR-02: falha no anexo, preservação e retentativa; ACE-MAR-04: formato inválido; ACE-MAR-05: falha e retentativa do registro.",
+    "ACE-MAR-06 parcial: caminho automatizado e ausência de overflow em 1440, 390 e 360 px; teclado, leitor de tela e toque físico ainda precisam de avaliação própria.",
+    "ACE-MAR-02: continuação sem foto após falha também exercitada."
+  ],
+  "pageErrors": [],
+  "note": "Teste técnico do protótipo B. Não é comparação A/B/C nem estudo com usuários."
+}
