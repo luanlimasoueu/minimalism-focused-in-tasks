@@ -6,6 +6,12 @@ Receber referências, examinar tarefas e jornadas e propor especificações impl
 
 Avance com as informações disponíveis. Explicite hipóteses. Pergunte quando uma resposta alterar regras de negócio, coleta de dados, compromissos com clientes ou a sequência fundamental da jornada.
 
+## Primeira entrega visual
+
+A [revisão de direção](revisao-de-direcao.md) prioriza uma tela revisável cedo, com decisões específicas do negócio. Comece por uma tarefa concreta e referências acessíveis. Entregue uma tela utilizável, com os estados necessários para avaliar essa tarefa, e uma explicação curta das decisões de conteúdo, sequência, componentes e composição visual.
+
+Use esse primeiro resultado para conferir a direção com o responsável antes de expandir a jornada. Registre tempo até a primeira tela e esforço por etapa. Detalhe contratos, integrações e documentação conforme sua utilidade na implementação e revisão; mantenha o inspetor opcional. A primeira entrega precisa preservar validações, feedback e acessibilidade essenciais à tarefa.
+
 ## Entrada e autonomia de design
 
 Receba ramo, estilo, público, funcionalidades desejadas, resultado esperado e canais. Referências, design system e biblioteca de componentes são opcionais. Quando faltarem referências, proponha uma direção a partir do contexto e registre sua origem como proposta.

@@ -2,6 +2,8 @@
 
 Base para transformar referências de interface em jornadas e especificações de telas com IA.
 
+**Prioridade após a avaliação da v0.2:** reduzir o tempo até a primeira tela revisável e demonstrar decisões específicas do negócio. O retorno recebido e os critérios para a próxima entrega estão na [revisão de direção](revisao-de-direcao.md).
+
 **Evolução v0.2:** [laboratório dos dois negócios](index.html), [implementação e testes](melhorias-v2.md), contratos estruturados e painel de rastreabilidade. Para usar: `npm ci`, `npm run dev` e abrir `http://127.0.0.1:4174/`.
 
 **Telas disponíveis:** [marcenaria](pilotos/marcenaria/prototipo/README.md), [supermercado](pilotos/supermercado/prototipo/README.md) e [capturas históricas da marcenaria v1](pilotos/marcenaria/evidencias/index.html). As capturas e os resultados da versão atual ficam em [evidências por execução](evidencias/README.md).
@@ -22,6 +24,7 @@ O negócio e o estilo dão contexto e identidade. A pesquisa de UI/UX fundamenta
 
 | Documento | Conteúdo |
 | --- | --- |
+| [Revisão de direção](revisao-de-direcao.md) | Avaliação sobre demora e telas convencionais, prioridades e critérios da próxima entrega |
 | [Proposta do projeto](proposta.md) | Visão, diferencial, entradas, responsabilidades, fluxo, entregáveis e critérios de avaliação |
 | [Instruções para a IA](workflow.md) | Procedimento de análise, pesquisa, seleção de componentes e especificação |
 | [Fontes gratuitas de UI/UX](fontes-ui-ux.md) | Sites para consulta e protocolo de pesquisa com rastreabilidade |

@@ -67,3 +67,7 @@ Nenhuma das questões exige interromper tarefas documentais independentes. Marce
 ## Atualização de implementação — v0.2
 
 Parte das propostas foi implementada em dois demonstradores: contratos estruturados, temas separados, painel de rastreabilidade, mudança controlada, testes e registro de evidências. O [relatório da evolução](melhorias-v2.md) detalha o escopo e as [evidências por execução](evidencias/README.md) registram os resultados. Isso não significa que os 20 projetos pesquisados foram integrados: as dependências efetivamente instaladas constam no `package.json`. Comparação independente A/B/C e avaliação com pessoas continuam pendentes.
+
+## Avaliação da entrega e nova prioridade
+
+O responsável considerou o tempo de processamento alto para telas percebidas como padrão. A [revisão de direção](revisao-de-direcao.md) registra esse retorno, o diagnóstico e critérios para uma primeira entrega visual mais rápida e específica do negócio. O painel permanece como apoio opcional. Os testes aprovados não substituem essa avaliação da experiência, e não há medição que permita quantificar a demora ou alegar ganho de produtividade.
