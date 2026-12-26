@@ -54,6 +54,11 @@ test("troca de estilo preserva tarefa e dados em ambos os negócios", async ({
     await page.goto(
       `/pilotos/${domain}/prototipo/?metodo=1${domain === "marcenaria" ? "#projeto" : ""}`,
     );
+    await expect(page.locator("main")).toHaveAttribute(
+      "data-screen-id",
+      /SCR-/,
+    );
+    await expect(page.locator("[data-element-id]").first()).toBeVisible();
     const elements = await page
       .locator("[data-element-id]")
       .evaluateAll((els) => els.map((el) => el.dataset.elementId));

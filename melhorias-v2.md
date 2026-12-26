@@ -67,3 +67,7 @@ Os resultados de execuções anteriores ficam em diretórios próprios, mesmo qu
 - O protocolo de estudo e os modelos existentes continuam sendo usados para coletar observações reais quando houver participantes.
 
 O objetivo desta entrega é tornar o método demonstrável e testável, com limites registrados. Seu diferencial continua sendo uma hipótese de execução e valor a comparar.
+
+## Verificação inicial em Linux
+
+A [primeira execução de CI](https://github.com/luanlimasoueu/minimalism-focused-in-tasks/actions/runs/51970223326) passou nos 13 testes unitários e em 21 dos 22 testes de navegador. A falha restante era uma leitura prematura do DOM no teste de troca de tema: o catálogo ainda estava carregando e a lista de elementos era registrada vazia. O teste passou a aguardar a identificação da tela e seu primeiro elemento visível antes de capturar o estado. Não foi adicionada retentativa automática para ocultar a falha. Consulte as execuções seguintes no GitHub Actions para o resultado após essa correção.
