@@ -34,14 +34,22 @@ As validações de campos e formato de imagem estão no próprio fluxo. Uma falh
 node --test pilotos/marcenaria/prototipo/tests/unit.test.mjs
 ```
 
-Para repetir o teste de navegador, instalar `playwright-core` em um ambiente de desenvolvimento e disponibilizar o Chrome. O script inicia e encerra um servidor próprio e usa um perfil de navegador separado.
+Na raiz, com Node 22 ou superior:
 
 ```sh
-PLAYWRIGHT_MODULE_PATH=/caminho/para/playwright-core/index.mjs \
-CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
-node pilotos/marcenaria/prototipo/tests/browser.mjs
+npm ci
+npx playwright install chromium
+npm test
 ```
 
-Sem `PLAYWRIGHT_MODULE_PATH`, o script tenta importar `playwright-core` do ambiente Node disponível. O caminho padrão de Chrome é macOS e pode ser substituído. O teste regenera capturas e `resultado-tecnico.json` em `../evidencias/`. A versão da biblioteca utilizada na primeira execução consta no [relatório](../relatorio-prototipo.md).
+No macOS também é possível usar o Chrome instalado:
+
+```sh
+CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" npm test
+```
+
+A suíte atual inicia e encerra um servidor próprio, usa perfis separados e testa os dois negócios em desktop e emulação mobile. O script legado `tests/browser.mjs` encaminha para essa suíte. As novas capturas e resultados ficam em [evidências por execução](../../../evidencias/README.md); as 12 capturas originais permanecem como histórico v1.
+
+O parâmetro `?metodo=1` habilita o painel que relaciona elementos, tarefas, fontes e resultados técnicos. `?metodo=1&mudanca=bairro` exige bairro e demonstra uma alteração controlada de regra. Os temas Natural e Azul podem ser alternados sem alterar o pedido. Veja [a evolução v0.2](../../../melhorias-v2.md).
 
 O teste técnico não substitui a comparação A/B/C, a verificação completa de acessibilidade nem a observação com usuários.

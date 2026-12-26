@@ -1,0 +1,315 @@
+{
+  "id": "marcenaria",
+  "revision": "2.0.0",
+  "brand": "Oficina Clara",
+  "actors": [
+    {
+      "id": "PES-MAR-01",
+      "name": "Pessoa interessada em móvel residencial sob medida",
+      "evidenceStatus": "provisional"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TAR-MAR-01",
+      "actorId": "PES-MAR-01",
+      "goal": "Enviar um pedido inicial e entender o próximo passo",
+      "completion": "Confirmação simulada com dados revisados e indicação de contato"
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCR-MAR-01",
+      "route": "inicio",
+      "label": "Início",
+      "taskIds": ["TAR-MAR-01"]
+    },
+    {
+      "id": "SCR-MAR-02",
+      "route": "projeto",
+      "label": "O projeto",
+      "taskIds": ["TAR-MAR-01"]
+    },
+    {
+      "id": "SCR-MAR-03",
+      "route": "contato",
+      "label": "Seu contato",
+      "taskIds": ["TAR-MAR-01"]
+    },
+    {
+      "id": "SCR-MAR-04",
+      "route": "revisao",
+      "label": "Revisão",
+      "taskIds": ["TAR-MAR-01"]
+    },
+    {
+      "id": "SCR-MAR-05",
+      "route": "concluido",
+      "label": "Confirmação",
+      "taskIds": ["TAR-MAR-01"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-MAR-01",
+      "kind": "fixture",
+      "url": "pilotos/marcenaria/brief.md",
+      "excerpt": "REG-MAR-01 e 02: ambiente, descrição, nome e telefone obrigatórios; medidas não exigidas."
+    },
+    {
+      "id": "SRC-MAR-02",
+      "kind": "fixture",
+      "url": "pilotos/marcenaria/brief.md",
+      "excerpt": "REG-MAR-03 e 04: foto opcional; falha permite retentativa ou continuação sem perda de dados."
+    },
+    {
+      "id": "SRC-MAR-03",
+      "kind": "fixture",
+      "url": "pilotos/marcenaria/brief.md",
+      "excerpt": "REG-MAR-05: conferir e corrigir antes da conclusão."
+    },
+    {
+      "id": "SRC-MAR-04",
+      "kind": "fixture",
+      "url": "pilotos/marcenaria/brief.md",
+      "excerpt": "REG-MAR-06 e 07: confirmar somente sucesso simulado, preservar dados e evitar duplicidade."
+    },
+    {
+      "id": "SRC-MAR-05",
+      "kind": "fixture",
+      "url": "pilotos/marcenaria/brief.md",
+      "excerpt": "REG-MAR-08: dados fictícios apenas em memória."
+    },
+    {
+      "id": "SRC-MAR-06",
+      "kind": "fixture",
+      "url": "pilotos/marcenaria/brief.md",
+      "excerpt": "Requisito do piloto: teclado, foco, responsividade, texto legível e necessidade de avaliar uso real."
+    },
+    {
+      "id": "SRC-MAR-07",
+      "kind": "fixture",
+      "url": "pilotos/marcenaria/brief.md",
+      "excerpt": "Revisão v2 do piloto: formato brasileiro de telefone; imagem JPEG/PNG até 5 MB com decodificação válida."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "ACE-MAR-01",
+      "title": "Pedido sem foto",
+      "procedure": "Preencher os quatro campos e concluir sem anexo; verificar confirmação simulada.",
+      "sourceIds": ["SRC-MAR-01", "SRC-MAR-02", "SRC-MAR-04"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-MAR-02",
+      "title": "Recuperação do anexo",
+      "procedure": "Falhar no anexo, verificar campos preservados e tentar novamente ou continuar sem foto.",
+      "sourceIds": ["SRC-MAR-02"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-MAR-03",
+      "title": "Correção do pedido",
+      "procedure": "Voltar e editar; conferir resumo atualizado com contato preservado.",
+      "sourceIds": ["SRC-MAR-03"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-MAR-04",
+      "title": "Validação de entradas",
+      "procedure": "Recusar campo obrigatório vazio, telefone inválido e imagem inválida/corrompida ou acima do limite.",
+      "sourceIds": ["SRC-MAR-01", "SRC-MAR-07"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-MAR-05",
+      "title": "Registro e histórico",
+      "procedure": "Durante registro bloquear duplicidade; recuperar falha; após sucesso, voltar e editar permite novo registro explícito.",
+      "sourceIds": ["SRC-MAR-04"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-MAR-06",
+      "title": "Teclado e apresentação",
+      "procedure": "Percorrer por teclado, conferir foco e reflow em viewports e texto ampliado definidos no teste.",
+      "sourceIds": ["SRC-MAR-06"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-MAR-USO",
+      "title": "Compreensão com pessoas",
+      "procedure": "Observar pessoas representativas e registrar conclusão, ajuda e compreensão do próximo passo.",
+      "sourceIds": ["SRC-MAR-06"],
+      "method": "manual"
+    }
+  ],
+  "elements": [
+    {
+      "id": "ELM-MAR-START",
+      "label": "Começar meu projeto",
+      "screenId": "SCR-MAR-01",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Levar da oferta para a tarefa principal sem ações concorrentes.",
+      "sourceIds": ["SRC-MAR-01"],
+      "criterionIds": ["ACE-MAR-01"],
+      "selector": "[data-element-id=\"ELM-MAR-START\"]"
+    },
+    {
+      "id": "ELM-MAR-HOW",
+      "label": "Como funciona",
+      "screenId": "SCR-MAR-01",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Explicar etapas sob demanda sem ampliar a leitura inicial.",
+      "sourceIds": ["SRC-MAR-03"],
+      "criterionIds": ["ACE-MAR-01"],
+      "selector": "[data-element-id=\"ELM-MAR-HOW\"]"
+    },
+    {
+      "id": "ELM-MAR-ROOM",
+      "label": "Ambiente",
+      "screenId": "SCR-MAR-02",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Identificar o contexto do móvel com opções reconhecíveis.",
+      "sourceIds": ["SRC-MAR-01"],
+      "criterionIds": ["ACE-MAR-01", "ACE-MAR-04"],
+      "selector": "[data-element-id=\"ELM-MAR-ROOM\"]"
+    },
+    {
+      "id": "ELM-MAR-DESCRIPTION",
+      "label": "Descrição do móvel",
+      "screenId": "SCR-MAR-02",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Permitir explicar a necessidade sem exigir especificação técnica.",
+      "sourceIds": ["SRC-MAR-01"],
+      "criterionIds": ["ACE-MAR-01", "ACE-MAR-03", "ACE-MAR-04"],
+      "selector": "[data-element-id=\"ELM-MAR-DESCRIPTION\"]"
+    },
+    {
+      "id": "ELM-MAR-PHOTO",
+      "label": "Referência opcional",
+      "screenId": "SCR-MAR-02",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Ajudar a explicar a ideia sem tornar a imagem um bloqueio.",
+      "sourceIds": ["SRC-MAR-02", "SRC-MAR-07"],
+      "criterionIds": ["ACE-MAR-02", "ACE-MAR-04"],
+      "selector": "[data-element-id=\"ELM-MAR-PHOTO\"]"
+    },
+    {
+      "id": "ELM-MAR-NEXT",
+      "label": "Continuar projeto",
+      "screenId": "SCR-MAR-02",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Avançar apenas quando o contexto mínimo está preenchido.",
+      "sourceIds": ["SRC-MAR-01"],
+      "criterionIds": ["ACE-MAR-01", "ACE-MAR-04"],
+      "selector": "[data-element-id=\"ELM-MAR-NEXT\"]"
+    },
+    {
+      "id": "ELM-MAR-NAME",
+      "label": "Nome",
+      "screenId": "SCR-MAR-03",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Identificar como iniciar a conversa no atendimento.",
+      "sourceIds": ["SRC-MAR-01"],
+      "criterionIds": ["ACE-MAR-01", "ACE-MAR-04"],
+      "selector": "[data-element-id=\"ELM-MAR-NAME\"]"
+    },
+    {
+      "id": "ELM-MAR-PHONE",
+      "label": "Telefone",
+      "screenId": "SCR-MAR-03",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Disponibilizar um contato em formato compatível com o cenário brasileiro.",
+      "sourceIds": ["SRC-MAR-01", "SRC-MAR-07"],
+      "criterionIds": ["ACE-MAR-01", "ACE-MAR-04"],
+      "selector": "[data-element-id=\"ELM-MAR-PHONE\"]"
+    },
+    {
+      "id": "ELM-MAR-PRIVACY",
+      "label": "Aviso de dados",
+      "screenId": "SCR-MAR-03",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Explicar que a demonstração usa dados fictícios e não transmite informações.",
+      "sourceIds": ["SRC-MAR-05"],
+      "criterionIds": ["ACE-MAR-01"],
+      "selector": "[data-element-id=\"ELM-MAR-PRIVACY\"]"
+    },
+    {
+      "id": "ELM-MAR-CONTACT-NEXT",
+      "label": "Revisar projeto",
+      "screenId": "SCR-MAR-03",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Conferir a solicitação antes do registro.",
+      "sourceIds": ["SRC-MAR-03"],
+      "criterionIds": ["ACE-MAR-03", "ACE-MAR-04"],
+      "selector": "[data-element-id=\"ELM-MAR-CONTACT-NEXT\"]"
+    },
+    {
+      "id": "ELM-MAR-PROJECT-REVIEW",
+      "label": "Resumo do projeto e edição",
+      "screenId": "SCR-MAR-04",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Permitir identificar e corrigir contexto incorreto antes de concluir.",
+      "sourceIds": ["SRC-MAR-03"],
+      "criterionIds": ["ACE-MAR-03"],
+      "selector": "[data-element-id=\"ELM-MAR-PROJECT-REVIEW\"]"
+    },
+    {
+      "id": "ELM-MAR-CONTACT-REVIEW",
+      "label": "Resumo do contato e edição",
+      "screenId": "SCR-MAR-04",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Evitar que o próximo passo dependa de contato informado incorretamente.",
+      "sourceIds": ["SRC-MAR-03"],
+      "criterionIds": ["ACE-MAR-03"],
+      "selector": "[data-element-id=\"ELM-MAR-CONTACT-REVIEW\"]"
+    },
+    {
+      "id": "ELM-MAR-NEXT-STEP",
+      "label": "Próximo passo",
+      "screenId": "SCR-MAR-04",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Explicitar a consequência da ação e o caráter simulado.",
+      "sourceIds": ["SRC-MAR-04"],
+      "criterionIds": ["ACE-MAR-01", "ACE-MAR-USO"],
+      "selector": "[data-element-id=\"ELM-MAR-NEXT-STEP\"]"
+    },
+    {
+      "id": "ELM-MAR-SUBMIT",
+      "label": "Concluir solicitação",
+      "screenId": "SCR-MAR-04",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Registrar com feedback e recuperação sem duplicidade.",
+      "sourceIds": ["SRC-MAR-04"],
+      "criterionIds": ["ACE-MAR-05", "ACE-MAR-06"],
+      "selector": "[data-element-id=\"ELM-MAR-SUBMIT\"]"
+    },
+    {
+      "id": "ELM-MAR-CONFIRMATION",
+      "label": "Confirmação e resumo",
+      "screenId": "SCR-MAR-05",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Distinguir resultado concluído do processamento e orientar continuidade.",
+      "sourceIds": ["SRC-MAR-04"],
+      "criterionIds": ["ACE-MAR-01", "ACE-MAR-05", "ACE-MAR-USO"],
+      "selector": "[data-element-id=\"ELM-MAR-CONFIRMATION\"]"
+    },
+    {
+      "id": "ELM-MAR-RESTART",
+      "label": "Começar outro projeto",
+      "screenId": "SCR-MAR-05",
+      "taskIds": ["TAR-MAR-01"],
+      "rationale": "Reiniciar de forma explícita sem reaproveitar dados por engano.",
+      "sourceIds": ["SRC-MAR-05"],
+      "criterionIds": ["ACE-MAR-05"],
+      "selector": "[data-element-id=\"ELM-MAR-RESTART\"]"
+    }
+  ],
+  "fields": {
+    "environmentOptions": ["Cozinha", "Quarto", "Sala", "Outro"],
+    "required": ["environment", "description", "name", "phone"],
+    "neighborhoodRequired": false,
+    "maxImageBytes": 5242880
+  }
+}

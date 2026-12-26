@@ -154,3 +154,7 @@ O projeto contém documentação, um catálogo de fontes e um modelo de spec. Ai
 A documentação pode ser usada com um agente que tenha acesso aos materiais e às ferramentas necessárias. A aplicação automatizada é uma possível evolução, ainda sem implementação neste repositório.
 
 O [plano de integração dos 20 projetos](integracoes-workflow.md) define a composição candidata e as fases de piloto, contrato de dados, executor visual, verificação e comparação. Os [achados e propostas](achados-e-propostas.md) registram a base dessa direção e suas pendências. Essas integrações ainda não foram implementadas.
+
+## Atualização de implementação — v0.2
+
+Parte das propostas foi implementada em dois demonstradores: contratos estruturados, temas separados, painel de rastreabilidade, mudança controlada, testes e registro de evidências. O [relatório da evolução](melhorias-v2.md) detalha o escopo e as [evidências por execução](evidencias/README.md) registram os resultados. Isso não significa que os 20 projetos pesquisados foram integrados: as dependências efetivamente instaladas constam no `package.json`. Comparação independente A/B/C e avaliação com pessoas continuam pendentes.

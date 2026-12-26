@@ -1,0 +1,24 @@
+{
+  "name": "minimalism-focused-in-tasks",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test:unit": "node --test tests/*.test.mjs pilotos/marcenaria/prototipo/tests/unit.test.mjs",
+    "test:e2e": "node scripts/run-e2e.mjs",
+    "test": "npm run validate && npm run test:unit && npm run test:e2e && npm run evidence:check",
+    "evidence:check": "node scripts/check-evidence.mjs",
+    "format": "prettier --write lib config contratos scripts tests playwright.config.js index.html pilotos/*/prototipo/*.js pilotos/*/prototipo/*.css pilotos/*/prototipo/*.html",
+    "compare": "node scripts/compare.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "prettier": "3.10.3"
+  }
+}

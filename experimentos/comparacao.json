@@ -1,0 +1,10 @@
+{
+  "id":"COMP-01",
+  "status":"preparado, sem comparação independente executada",
+  "conditions":[
+    {"id":"A","method":"Briefing comum","status":"não executada","runs":[]},
+    {"id":"B","method":"Nosso workflow","status":"demonstradores técnicos disponíveis; execução comparável pendente","runs":[]},
+    {"id":"C","method":"Método existente com versão fixada","status":"não executada","runs":[]}
+  ],
+  "limitations":["Testes técnicos não são comparação de geração.","Nenhuma sessão com participantes reais foi realizada.","Briefing, modelo, orçamento e critérios devem ser congelados antes das condições independentes."]
+}

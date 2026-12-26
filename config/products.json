@@ -1,0 +1,56 @@
+[
+  {
+    "id": "arroz",
+    "name": "Arroz integral",
+    "category": "Despensa",
+    "unit": "Pacote · 1 kg",
+    "priceCents": 890,
+    "stock": 5,
+    "art": "grain"
+  },
+  {
+    "id": "feijao",
+    "name": "Feijão carioca",
+    "category": "Despensa",
+    "unit": "Pacote · 1 kg",
+    "priceCents": 750,
+    "stock": 4,
+    "art": "bean"
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "category": "Hortifruti",
+    "unit": "Porção · 1 kg",
+    "priceCents": 690,
+    "stock": 6,
+    "art": "banana"
+  },
+  {
+    "id": "tomate",
+    "name": "Tomate",
+    "category": "Hortifruti",
+    "unit": "Porção · 500 g",
+    "priceCents": 450,
+    "stock": 3,
+    "art": "tomato"
+  },
+  {
+    "id": "leite",
+    "name": "Leite integral",
+    "category": "Geladeira",
+    "unit": "Caixa · 1 L",
+    "priceCents": 520,
+    "stock": 4,
+    "art": "milk"
+  },
+  {
+    "id": "iogurte",
+    "name": "Iogurte natural",
+    "category": "Geladeira",
+    "unit": "Pote · 170 g",
+    "priceCents": 390,
+    "stock": 0,
+    "art": "yogurt"
+  }
+]

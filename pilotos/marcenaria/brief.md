@@ -62,6 +62,12 @@ Aplicar a mesma mudança às condições. Criar revisão nova e critério ACE-MA
 
 ## Estado da execução
 
+### Evolução v2 do exercício
+
+O [contrato estruturado](../../contratos/marcenaria.json) explicita o formato brasileiro de contato: DDD e 8 ou 9 dígitos, com prefixo +55 opcional. São regras de formato do piloto, sem confirmação de existência do telefone. Anexos JPEG/PNG têm limite de 5 MB e precisam ser decodificáveis como imagem. O cenário `mudanca=bairro` implementa MUD-MAR-01 sem alterar o contrato base. O critério manual de uso real recebe ID ACE-MAR-USO, separado do critério automatizado ACE-MAR-07 da mudança de bairro.
+
+Essas alterações pertencem à revisão v2; o [relatório v1](relatorio-prototipo.md) e suas capturas continuam como registro histórico. As novas execuções têm manifestos próprios no índice `evidencias/indice.json` da raiz.
+
 - Briefing fictício: preparado.
 - Protótipo exploratório e capturas: produzidos; ver [relatório técnico](relatorio-prototipo.md).
 - Congelamento de revisão, ferramentas e orçamento: pendente.

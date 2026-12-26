@@ -1,0 +1,267 @@
+.pickup-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.pickup-options label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--white);
+  min-height: 52px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.pickup-options input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--ink);
+  flex-shrink: 0;
+}
+.market {
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px 36px 60px;
+}
+.market-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+.market h1 {
+  font-size: 48px;
+}
+.market .intro {
+  margin-bottom: 0;
+}
+.market-search {
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.product {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  min-width: 0;
+}
+.product-art {
+  height: 155px;
+  background: var(--sage);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.product-art svg {
+  width: 105px;
+  height: 105px;
+}
+.product-copy {
+  padding: 20px;
+}
+.product h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+.product .unit {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0 18px;
+}
+.product .price {
+  font-size: 20px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 15px;
+}
+.product .primary {
+  width: 100%;
+}
+.product .stock-note {
+  font-size: 11px;
+  color: var(--muted);
+  min-height: 20px;
+  margin-top: 8px;
+}
+.product button:disabled {
+  cursor: not-allowed;
+}
+.basket-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.basket-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.basket-item .item-info {
+  flex: 1;
+  min-width: 0;
+}
+.basket-item h2 {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.basket-item .hint {
+  font-size: 12px;
+}
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.quantity button {
+  height: 44px;
+  width: 44px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 19px;
+}
+.quantity output {
+  min-width: 16px;
+  text-align: center;
+}
+.line-total {
+  min-width: 80px;
+  text-align: right;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 19px;
+  padding: 23px 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+.market select {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--white);
+  padding: 12px;
+}
+.empty {
+  padding: 40px 0;
+}
+.empty h2 {
+  font:
+    30px Georgia,
+    serif;
+  margin-bottom: 14px;
+}
+.empty p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.market-flow {
+  max-width: 710px;
+}
+.market-flow h1 {
+  font-size: 42px;
+}
+.market .review-data {
+  grid-template-columns: 110px minmax(0, 1fr);
+}
+.market-steps {
+  margin: 24px 0 35px;
+}
+.market-steps .steps {
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 12px;
+}
+.market .form-actions .hint {
+  max-width: 260px;
+}
+.stock-note.error-text {
+  color: var(--error);
+}
+@media (max-width: 760px) {
+  .market {
+    padding: 30px 24px 45px;
+  }
+  .market-top {
+    display: block;
+  }
+  .market-top > .primary {
+    margin-top: 22px;
+  }
+  .market h1 {
+    font-size: 38px;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .product-art {
+    height: 110px;
+  }
+  .product-art svg {
+    height: 78px;
+    width: 78px;
+  }
+  .product-copy {
+    padding: 13px;
+  }
+  .product h2 {
+    font-size: 14px;
+  }
+  .product .unit {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+  .product .price {
+    font-size: 18px;
+  }
+  .product .primary {
+    font-size: 12px;
+    padding: 12px 8px;
+    min-height: 46px;
+  }
+  .basket-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .basket-item .item-info {
+    flex-basis: calc(100% - 110px);
+  }
+  .quantity {
+    order: 3;
+  }
+  .line-total {
+    margin-left: auto;
+  }
+  .market .review-data {
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+  .market-steps .steps {
+    font-size: 11px;
+  }
+  .market-steps .steps li {
+    font-size: 10px;
+  }
+}

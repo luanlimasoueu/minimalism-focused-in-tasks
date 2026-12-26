@@ -133,3 +133,7 @@ pilotos/<caso>/
 ```
 
 O briefing e os modelos estão preparados. Também existe um [protótipo exploratório com testes técnicos e capturas](pilotos/marcenaria/relatorio-prototipo.md). Isso não é uma execução comparativa A/B/C do protocolo: ainda faltam condições independentes, alteração controlada, revisão de rastreabilidade por outra pessoa e sessões com participantes.
+
+## Atualização de implementação — v0.2
+
+Parte das propostas foi implementada em dois demonstradores: contratos estruturados, temas separados, painel de rastreabilidade, mudança controlada, testes e registro de evidências. O [relatório da evolução](melhorias-v2.md) detalha o escopo e as [evidências por execução](evidencias/README.md) registram os resultados. Isso não significa que os 20 projetos pesquisados foram integrados: as dependências efetivamente instaladas constam no `package.json`. Comparação independente A/B/C e avaliação com pessoas continuam pendentes.

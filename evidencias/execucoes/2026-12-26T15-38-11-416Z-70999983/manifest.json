@@ -1,0 +1,121 @@
+{
+  "runId": "2026-12-26T15-38-11-416Z-70999983",
+  "at": "2026-12-26T15:38:22.980Z",
+  "status": "failed",
+  "gitCommit": "dcf975d385b96f0ad05f92340cfbec3119103478",
+  "sourceFiles": [
+    {
+      "path": "config/products.json",
+      "sha256": "d86e3fdfc06b3626a490fcd0bfa751a3e757b12b358d287d14f4848450e25169"
+    },
+    {
+      "path": "config/themes.js",
+      "sha256": "7cd4c25a923a26b15129e452c13a15918effd281b88aa34f29ffd368e17eec0d"
+    },
+    {
+      "path": "contratos/marcenaria.json",
+      "sha256": "fbf7efe5f0975a41da5f96dee60088bc13404a27252b63f3ac9265d766bf5c56"
+    },
+    {
+      "path": "contratos/supermercado.json",
+      "sha256": "8efcce88c4f20d56b6ed2260aa28f7dfc15ac798fc86851dcadc17842a3c7e97"
+    },
+    {
+      "path": "index.html",
+      "sha256": "f585115b82a803d1d4aad5f299b8d8efa72d2300960b01490da308a86157a94a"
+    },
+    {
+      "path": "lib/contracts.js",
+      "sha256": "ef93b4fa86954457404e62fca8bad232f00bb0c400fc24cd1986345233e12a44"
+    },
+    {
+      "path": "lib/evidence.js",
+      "sha256": "031725e55681f21153af10472d0ba82b0f9eb129759411b78d3bf041cb628ab7"
+    },
+    {
+      "path": "lib/inspector.css",
+      "sha256": "57e58395ed46ef322102ca7df75d34c0f3bdf9d0faafd2d2a48acc4838383ffb"
+    },
+    {
+      "path": "lib/inspector.js",
+      "sha256": "7574a27beaffd0aec133097058dd60916793ff6b7f3d4f6ad5a65cdf10c09ec7"
+    },
+    {
+      "path": "lib/ui.js",
+      "sha256": "46367f2b232f23926e7db3946979fe6236ef2697f63fde3ac56ba53f47c2f5db"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/app.js",
+      "sha256": "abd913e3db1f5e78a4e1640e22ee6c51289bde7bcb88a4fb364802d4f34bb2bb"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/illustration.js",
+      "sha256": "804ec88c97ea2cc3f0a117c8de330a71b6a764ae8b404e9f9def440d46301ade"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/index.html",
+      "sha256": "c977d643e7a11384bc6b067b9e923fd7fe29a875ad13ca80c5fe8033739e2e38"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/laboratorio.html",
+      "sha256": "19a3b921ce13a9624dc5a5e10509cd3549b9c9077b6dab9718c93ef83d2f1542"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/state.js",
+      "sha256": "32cec72922a07e907b11642d85f7f762520a28889e3ca6eb60879f1f95931ea3"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/styles.css",
+      "sha256": "12dfb0dfa06b0439fa1be9268610d5513e7e26b147bfa7dd85f1bd5fcc901652"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/app.js",
+      "sha256": "7da48de5f53ce49c01c64e61513a5d033b4de8bea93821559402ad3c295c85e5"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/index.html",
+      "sha256": "a8c8cce8b4416af3d7299c380ce43619e9bdf4cb88f3a3b1b51ec55380f3cc8d"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/state.js",
+      "sha256": "3a2037cf765492c2a704bba19b5c6e5fe9cc70c304e040e598a146e6f4dbbb5a"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/styles.css",
+      "sha256": "ae42af3dc9b04d3d48b9913dc35f41132d89abfe4369f596090d2e244f77aee5"
+    }
+  ],
+  "sourceDigest": "0f83e3112e23b55ea1547e9e8962c7ff11b32253b40de85302e55c7c53d636cd",
+  "environment": {
+    "node": "v26.4.0",
+    "platform": "darwin",
+    "chromePath": "explicit"
+  },
+  "tests": [
+    {
+      "title": "elemento liga pessoa, tarefa, fonte, critério e evidência; modal devolve foco",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 1549,
+      "criteria": [],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "teclado, reflow e acessibilidade automatizada do mercado",
+      "project": "desktop",
+      "status": "failed",
+      "durationMs": 7874,
+      "criteria": [
+        "ACE-SUP-05"
+      ],
+      "attachments": [
+        "evidencias/execucoes/2026-12-26T15-38-11-416Z-70999983/1-0.png"
+      ],
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByLabel('Horário de retirada')\nExpected: not \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  7000ms\n\nCall log:\n\u001b[2m  - Expect \"not toHaveValue\" getByLabel('Horário de retirada') with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByLabel('Horário de retirada')\u001b[22m\n\u001b[2m    18 × locator resolved to <select id=\"slot\" required=\"\" aria-invalid=\"true\" aria-describedby=\"slot-error\" data-element-id=\"ELM-SUP-SLOT\">…</select>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n"
+      ]
+    }
+  ],
+  "note": "Verificação automatizada local. Sem participantes reais, comparação independente ou conformidade completa de acessibilidade."
+}

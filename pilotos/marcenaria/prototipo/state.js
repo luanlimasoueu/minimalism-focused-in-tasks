@@ -1,19 +1,32 @@
-export const environments = ['Cozinha', 'Quarto', 'Sala', 'Outro'];
+import domain from "../../../contratos/marcenaria.json" with { type: "json" };
+export { validateContact, escapeHTML } from "../../../lib/ui.js";
+export const environments = domain.fields.environmentOptions;
 export function validateProject(data) {
   const errors = {};
-  if (!environments.includes(data.environment)) errors.environment = 'Escolha o ambiente do seu projeto.';
-  if (!data.description.trim()) errors.description = 'Conte o que você gostaria de criar.';
+  if (!environments.includes(data.environment))
+    errors.environment = "Escolha o ambiente do seu projeto.";
+  if (!data.description.trim())
+    errors.description = "Conte o que você gostaria de criar.";
   return errors;
-}
-export function validateContact(data) {
-  const errors = {};
-  if (!data.name.trim()) errors.name = 'Informe como podemos chamar você.';
-  if (!data.phone.trim()) errors.phone = 'Informe um telefone para contato.';
-  return errors;
-}
-export function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
 }
 export function acceptsImage(file) {
-  return ['image/jpeg', 'image/png'].includes(file.type);
+  return ["image/jpeg", "image/png"].includes(file.type);
+}
+export function imageFileError(file) {
+  if (!acceptsImage(file))
+    return "Escolha uma imagem JPEG ou PNG. Seu projeto continua preenchido.";
+  if (!file.size || file.size > domain.fields.maxImageBytes)
+    return "Escolha uma imagem de até 5 MB, com conteúdo válido.";
+  return "";
+}
+export async function validateImageFile(file) {
+  const error = imageFileError(file);
+  if (error) return error;
+  try {
+    const bitmap = await createImageBitmap(file);
+    bitmap.close();
+    return "";
+  } catch {
+    return "Não foi possível abrir esta imagem. Escolha outro arquivo JPEG ou PNG.";
+  }
 }

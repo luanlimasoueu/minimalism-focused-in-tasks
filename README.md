@@ -2,7 +2,9 @@
 
 Base para transformar referências de interface em jornadas e especificações de telas com IA.
 
-**Telas disponíveis:** [protótipo de marcenaria](pilotos/marcenaria/prototipo/README.md) e [galeria com 12 capturas desktop/mobile](pilotos/marcenaria/evidencias/index.html).
+**Evolução v0.2:** [laboratório dos dois negócios](index.html), [implementação e testes](melhorias-v2.md), contratos estruturados e painel de rastreabilidade. Para usar: `npm ci`, `npm run dev` e abrir `http://127.0.0.1:4174/`.
+
+**Telas disponíveis:** [marcenaria](pilotos/marcenaria/prototipo/README.md), [supermercado](pilotos/supermercado/prototipo/README.md) e [capturas históricas da marcenaria v1](pilotos/marcenaria/evidencias/index.html). As capturas e os resultados da versão atual ficam em [evidências por execução](evidencias/README.md).
 
 O resultado esperado é uma interface que ajude o usuário a concluir sua tarefa, com informações, controles e feedback suficientes. Quantidade de espaços em branco ou de componentes não demonstra, por si só, simplicidade.
 
@@ -12,7 +14,7 @@ O resultado esperado é uma interface que ajude o usuário a concluir sua tarefa
 
 Cada tela identifica quem a usa, a tarefa a concluir e a função de seus elementos. A entrega inclui justificativas, critérios observáveis e um registro do que foi verificado, do que precisa de ajuste e do que ainda depende de teste.
 
-**Pessoa → tarefa → tela → elemento → justificativa → critério → verificação.**
+**Pessoa → tarefa → tela → elemento → justificativa → fonte → critério → evidência.**
 
 O negócio e o estilo dão contexto e identidade. A pesquisa de UI/UX fundamenta as escolhas. A contribuição para a tarefa orienta a revisão. Veja [os compromissos e exemplos do diferencial](proposta.md#diferencial-proposto).
 
@@ -87,4 +89,4 @@ O fluxo compartilha princípios, tokens e componentes quando fizer sentido. A jo
 
 ## Situação atual
 
-Este repositório contém documentação do método e um protótipo web navegável do caso fictício de marcenaria, com capturas e testes técnicos. Ainda não há plataforma de geração, integração com modelos ou comparação A/B/C executada. As telas e o arquivo `telas-dos-videos.zip` mencionados no histórico não estão presentes no diretório e não foram analisados.
+Este repositório contém documentação do método, dois protótipos web navegáveis de negócios fictícios, contratos estruturados, painel de rastreabilidade, temas independentes e testes reproduzíveis. Veja o [relatório da evolução v0.2](melhorias-v2.md) e as [evidências](evidencias/README.md). Ainda não há plataforma de geração, integração com modelos ou comparação A/B/C executada. As telas e o arquivo `telas-dos-videos.zip` mencionados no histórico não estão presentes no diretório e não foram analisados.

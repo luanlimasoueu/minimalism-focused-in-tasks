@@ -1,0 +1,337 @@
+{
+  "runId": "2026-12-26T15-42-09-709Z-2415a9bf",
+  "at": "2026-12-26T15:42:50.515Z",
+  "status": "passed",
+  "gitCommit": "dcf975d385b96f0ad05f92340cfbec3119103478",
+  "sourceFiles": [
+    {
+      "path": "config/products.json",
+      "sha256": "d86e3fdfc06b3626a490fcd0bfa751a3e757b12b358d287d14f4848450e25169"
+    },
+    {
+      "path": "config/themes.js",
+      "sha256": "7cd4c25a923a26b15129e452c13a15918effd281b88aa34f29ffd368e17eec0d"
+    },
+    {
+      "path": "contratos/marcenaria.json",
+      "sha256": "fbf7efe5f0975a41da5f96dee60088bc13404a27252b63f3ac9265d766bf5c56"
+    },
+    {
+      "path": "contratos/supermercado.json",
+      "sha256": "8efcce88c4f20d56b6ed2260aa28f7dfc15ac798fc86851dcadc17842a3c7e97"
+    },
+    {
+      "path": "index.html",
+      "sha256": "f585115b82a803d1d4aad5f299b8d8efa72d2300960b01490da308a86157a94a"
+    },
+    {
+      "path": "lib/contracts.js",
+      "sha256": "ef93b4fa86954457404e62fca8bad232f00bb0c400fc24cd1986345233e12a44"
+    },
+    {
+      "path": "lib/evidence.js",
+      "sha256": "031725e55681f21153af10472d0ba82b0f9eb129759411b78d3bf041cb628ab7"
+    },
+    {
+      "path": "lib/inspector.css",
+      "sha256": "57e58395ed46ef322102ca7df75d34c0f3bdf9d0faafd2d2a48acc4838383ffb"
+    },
+    {
+      "path": "lib/inspector.js",
+      "sha256": "7574a27beaffd0aec133097058dd60916793ff6b7f3d4f6ad5a65cdf10c09ec7"
+    },
+    {
+      "path": "lib/ui.js",
+      "sha256": "46367f2b232f23926e7db3946979fe6236ef2697f63fde3ac56ba53f47c2f5db"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/app.js",
+      "sha256": "1b92ab8ca9ad3d5b4c52c9792c75fb870a68bbfd2b3386259449198b48c74617"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/illustration.js",
+      "sha256": "804ec88c97ea2cc3f0a117c8de330a71b6a764ae8b404e9f9def440d46301ade"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/index.html",
+      "sha256": "c977d643e7a11384bc6b067b9e923fd7fe29a875ad13ca80c5fe8033739e2e38"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/laboratorio.html",
+      "sha256": "19a3b921ce13a9624dc5a5e10509cd3549b9c9077b6dab9718c93ef83d2f1542"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/state.js",
+      "sha256": "32cec72922a07e907b11642d85f7f762520a28889e3ca6eb60879f1f95931ea3"
+    },
+    {
+      "path": "pilotos/marcenaria/prototipo/styles.css",
+      "sha256": "12dfb0dfa06b0439fa1be9268610d5513e7e26b147bfa7dd85f1bd5fcc901652"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/app.js",
+      "sha256": "eb2537fed15b35272c58bbfd52e4d7a0344bac3e1f5f7412e186e701e81b6af0"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/index.html",
+      "sha256": "a8c8cce8b4416af3d7299c380ce43619e9bdf4cb88f3a3b1b51ec55380f3cc8d"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/state.js",
+      "sha256": "3a2037cf765492c2a704bba19b5c6e5fe9cc70c304e040e598a146e6f4dbbb5a"
+    },
+    {
+      "path": "pilotos/supermercado/prototipo/styles.css",
+      "sha256": "5be74bc975a82c8b0d9f78e777e47a0b781bcd60dc7adca535fb3b88967933c2"
+    }
+  ],
+  "sourceDigest": "94946ddac1534f42152d20cf2cc91ced6c381029c3dcae108c5052e9b7bf8ca2",
+  "environment": {
+    "node": "v26.4.0",
+    "platform": "darwin",
+    "chromePath": "explicit"
+  },
+  "tests": [
+    {
+      "title": "elemento liga pessoa, tarefa, fonte, critério e evidência; modal devolve foco",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 943,
+      "criteria": [],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "troca de estilo preserva tarefa e dados em ambos os negócios",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 337,
+      "criteria": [],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "telas não exibem controles do laboratório fora do modo método",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 247,
+      "criteria": [],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "pedido sem foto, edição e retorno após concluir",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 3479,
+      "criteria": [
+        "ACE-MAR-01",
+        "ACE-MAR-03",
+        "ACE-MAR-05"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "validação de campos, telefone, tamanho e imagem corrompida",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 1696,
+      "criteria": [
+        "ACE-MAR-04"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "falhas recuperáveis e opção de continuar sem foto",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 5855,
+      "criteria": [
+        "ACE-MAR-02",
+        "ACE-MAR-05"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "mudança controlada inclui bairro e preserva após falha e retorno",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 1907,
+      "criteria": [
+        "ACE-MAR-07"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "percurso por teclado, reflow e acessibilidade automatizada",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 868,
+      "criteria": [
+        "ACE-MAR-06"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "busca, disponibilidade, estoque e total em centavos",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 768,
+      "criteria": [
+        "ACE-SUP-01",
+        "ACE-SUP-02"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "retirada, revisão, falha e conclusão sem pagamento",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 2494,
+      "criteria": [
+        "ACE-SUP-03",
+        "ACE-SUP-04"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "teclado, reflow e acessibilidade automatizada do mercado",
+      "project": "desktop",
+      "status": "passed",
+      "durationMs": 618,
+      "criteria": [
+        "ACE-SUP-05"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "elemento liga pessoa, tarefa, fonte, critério e evidência; modal devolve foco",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 924,
+      "criteria": [],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "troca de estilo preserva tarefa e dados em ambos os negócios",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 373,
+      "criteria": [],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "telas não exibem controles do laboratório fora do modo método",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 248,
+      "criteria": [],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "pedido sem foto, edição e retorno após concluir",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 3751,
+      "criteria": [
+        "ACE-MAR-01",
+        "ACE-MAR-03",
+        "ACE-MAR-05"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "validação de campos, telefone, tamanho e imagem corrompida",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 1524,
+      "criteria": [
+        "ACE-MAR-04"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "falhas recuperáveis e opção de continuar sem foto",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 5888,
+      "criteria": [
+        "ACE-MAR-02",
+        "ACE-MAR-05"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "mudança controlada inclui bairro e preserva após falha e retorno",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 1801,
+      "criteria": [
+        "ACE-MAR-07"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "percurso por teclado, reflow e acessibilidade automatizada",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 864,
+      "criteria": [
+        "ACE-MAR-06"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "busca, disponibilidade, estoque e total em centavos",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 844,
+      "criteria": [
+        "ACE-SUP-01",
+        "ACE-SUP-02"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "retirada, revisão, falha e conclusão sem pagamento",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 2768,
+      "criteria": [
+        "ACE-SUP-03",
+        "ACE-SUP-04"
+      ],
+      "attachments": [],
+      "errors": []
+    },
+    {
+      "title": "teclado, reflow e acessibilidade automatizada do mercado",
+      "project": "mobile",
+      "status": "passed",
+      "durationMs": 764,
+      "criteria": [
+        "ACE-SUP-05"
+      ],
+      "attachments": [],
+      "errors": []
+    }
+  ],
+  "note": "Verificação automatizada local. Sem participantes reais, comparação independente ou conformidade completa de acessibilidade."
+}

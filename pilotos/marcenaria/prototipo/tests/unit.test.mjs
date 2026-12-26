@@ -9,7 +9,7 @@ test('campos ausentes são apontados sem modificar os dados existentes', () => {
   assert.equal(data.name, 'Pessoa de teste');
 });
 test('pedido inicial não exige foto ou medidas', () => {
-  const data = { environment: 'Cozinha', description: 'Armário com forno', name: 'Teste', phone: 'Contato fictício' };
+  const data = { environment: 'Cozinha', description: 'Armário com forno', name: 'Teste', phone: '11 00000-0000' };
   assert.deepEqual(validateProject(data), {});
   assert.deepEqual(validateContact(data), {});
 });

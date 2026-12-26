@@ -63,3 +63,7 @@ Nenhum desses resultados foi demonstrado até agora. O método de verificação 
 | Haverá pesquisa ou usuários disponíveis? | Personas e necessidades provisórias identificadas | Conclusões sobre necessidades observadas e eficácia em uso |
 
 Nenhuma das questões exige interromper tarefas documentais independentes. Marcenaria e supermercado permanecem exemplos ilustrativos enquanto não houver um briefing específico confirmado.
+
+## Atualização de implementação — v0.2
+
+Parte das propostas foi implementada em dois demonstradores: contratos estruturados, temas separados, painel de rastreabilidade, mudança controlada, testes e registro de evidências. O [relatório da evolução](melhorias-v2.md) detalha o escopo e as [evidências por execução](evidencias/README.md) registram os resultados. Isso não significa que os 20 projetos pesquisados foram integrados: as dependências efetivamente instaladas constam no `package.json`. Comparação independente A/B/C e avaliação com pessoas continuam pendentes.

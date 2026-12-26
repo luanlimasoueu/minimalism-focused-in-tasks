@@ -1,0 +1,280 @@
+{
+  "id": "supermercado",
+  "revision": "2.0.0",
+  "brand": "Mercado do Bairro",
+  "actors": [
+    {
+      "id": "PES-SUP-01",
+      "name": "Pessoa repondo itens de casa para retirada",
+      "evidenceStatus": "provisional"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TAR-SUP-01",
+      "actorId": "PES-SUP-01",
+      "goal": "Encontrar produtos e concluir uma compra simulada para retirada",
+      "completion": "Pedido simulado confirmado com itens, total e horário revisados"
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCR-SUP-01",
+      "route": "catalogo",
+      "label": "Produtos",
+      "taskIds": ["TAR-SUP-01"]
+    },
+    {
+      "id": "SCR-SUP-02",
+      "route": "carrinho",
+      "label": "Carrinho",
+      "taskIds": ["TAR-SUP-01"]
+    },
+    {
+      "id": "SCR-SUP-03",
+      "route": "contato",
+      "label": "Retirada e contato",
+      "taskIds": ["TAR-SUP-01"]
+    },
+    {
+      "id": "SCR-SUP-04",
+      "route": "revisao",
+      "label": "Revisão",
+      "taskIds": ["TAR-SUP-01"]
+    },
+    {
+      "id": "SCR-SUP-05",
+      "route": "concluido",
+      "label": "Confirmação",
+      "taskIds": ["TAR-SUP-01"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-SUP-01",
+      "kind": "fixture",
+      "url": "pilotos/supermercado/brief.md",
+      "excerpt": "REG-SUP-01: catálogo fictício com preços em centavos e estoque limitado; busca não altera o carrinho."
+    },
+    {
+      "id": "SRC-SUP-02",
+      "kind": "fixture",
+      "url": "pilotos/supermercado/brief.md",
+      "excerpt": "REG-SUP-02: adicionar, ajustar e remover; respeitar estoque e calcular total pelos itens atuais."
+    },
+    {
+      "id": "SRC-SUP-03",
+      "kind": "fixture",
+      "url": "pilotos/supermercado/brief.md",
+      "excerpt": "REG-SUP-03: nome, telefone brasileiro e horário de retirada obrigatórios; sem endereço ou pagamento."
+    },
+    {
+      "id": "SRC-SUP-04",
+      "kind": "fixture",
+      "url": "pilotos/supermercado/brief.md",
+      "excerpt": "REG-SUP-04: revisar itens e contato; falha preserva dados; confirmar somente sucesso simulado e impedir duplicidade."
+    },
+    {
+      "id": "SRC-SUP-05",
+      "kind": "fixture",
+      "url": "pilotos/supermercado/brief.md",
+      "excerpt": "REG-SUP-05: dados de teste em memória; sem compra, reserva ou envio real."
+    },
+    {
+      "id": "SRC-SUP-06",
+      "kind": "fixture",
+      "url": "pilotos/supermercado/brief.md",
+      "excerpt": "Requisito do piloto: teclado, foco e apresentação responsiva; teste automatizado não substitui pessoas."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "ACE-SUP-01",
+      "title": "Busca e disponibilidade",
+      "procedure": "Buscar item, adicionar produto e manter carrinho; produto sem estoque não pode ser adicionado.",
+      "sourceIds": ["SRC-SUP-01", "SRC-SUP-02"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-SUP-02",
+      "title": "Quantidade e total",
+      "procedure": "Ajustar quantidade e remover; conferir limite de estoque, total inteiro em centavos e estado vazio.",
+      "sourceIds": ["SRC-SUP-02"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-SUP-03",
+      "title": "Contato e revisão",
+      "procedure": "Validar contato e horário; corrigir antes de concluir e preservar carrinho.",
+      "sourceIds": ["SRC-SUP-03", "SRC-SUP-04"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-SUP-04",
+      "title": "Falha e confirmação",
+      "procedure": "Falhar no registro, recuperar com itens e contato preservados e confirmar o pedido simulado.",
+      "sourceIds": ["SRC-SUP-04", "SRC-SUP-05"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-SUP-05",
+      "title": "Teclado e apresentação",
+      "procedure": "Executar cenário por teclado e testar reflow nos viewports definidos.",
+      "sourceIds": ["SRC-SUP-06"],
+      "method": "automated"
+    },
+    {
+      "id": "ACE-SUP-USO",
+      "title": "Compreensão com pessoas",
+      "procedure": "Observar pessoas representativas identificando disponibilidade, total e próximo passo.",
+      "sourceIds": ["SRC-SUP-06"],
+      "method": "manual"
+    }
+  ],
+  "elements": [
+    {
+      "id": "ELM-SUP-SEARCH",
+      "label": "Buscar produtos",
+      "screenId": "SCR-SUP-01",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Encontrar rapidamente um item por seu nome sem abandonar a tarefa.",
+      "sourceIds": ["SRC-SUP-01"],
+      "criterionIds": ["ACE-SUP-01"],
+      "selector": "[data-element-id=\"ELM-SUP-SEARCH\"]"
+    },
+    {
+      "id": "ELM-SUP-PRODUCTS",
+      "label": "Produtos e disponibilidade",
+      "screenId": "SCR-SUP-01",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Comparar preço e unidade, indicando estoque antes de adicionar.",
+      "sourceIds": ["SRC-SUP-01", "SRC-SUP-02"],
+      "criterionIds": ["ACE-SUP-01"],
+      "selector": "[data-element-id=\"ELM-SUP-PRODUCTS\"]"
+    },
+    {
+      "id": "ELM-SUP-BASKET-LINK",
+      "label": "Ver carrinho",
+      "screenId": "SCR-SUP-01",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Tornar visível a seleção acumulada e permitir avançar.",
+      "sourceIds": ["SRC-SUP-02"],
+      "criterionIds": ["ACE-SUP-01", "ACE-SUP-02"],
+      "selector": "[data-element-id=\"ELM-SUP-BASKET-LINK\"]"
+    },
+    {
+      "id": "ELM-SUP-BASKET",
+      "label": "Itens e quantidades",
+      "screenId": "SCR-SUP-02",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Conferir e ajustar a compra antes de fornecer contato.",
+      "sourceIds": ["SRC-SUP-02"],
+      "criterionIds": ["ACE-SUP-02"],
+      "selector": "[data-element-id=\"ELM-SUP-BASKET\"]"
+    },
+    {
+      "id": "ELM-SUP-TOTAL",
+      "label": "Total do carrinho",
+      "screenId": "SCR-SUP-02",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Mostrar a consequência das quantidades atuais com valor exato.",
+      "sourceIds": ["SRC-SUP-02"],
+      "criterionIds": ["ACE-SUP-02"],
+      "selector": "[data-element-id=\"ELM-SUP-TOTAL\"]"
+    },
+    {
+      "id": "ELM-SUP-CHECKOUT",
+      "label": "Escolher retirada",
+      "screenId": "SCR-SUP-02",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Avançar somente com itens no carrinho.",
+      "sourceIds": ["SRC-SUP-02", "SRC-SUP-03"],
+      "criterionIds": ["ACE-SUP-02", "ACE-SUP-03"],
+      "selector": "[data-element-id=\"ELM-SUP-CHECKOUT\"]"
+    },
+    {
+      "id": "ELM-SUP-NAME",
+      "label": "Nome",
+      "screenId": "SCR-SUP-03",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Identificar a pessoa na retirada simulada.",
+      "sourceIds": ["SRC-SUP-03"],
+      "criterionIds": ["ACE-SUP-03"],
+      "selector": "[data-element-id=\"ELM-SUP-NAME\"]"
+    },
+    {
+      "id": "ELM-SUP-PHONE",
+      "label": "Telefone",
+      "screenId": "SCR-SUP-03",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Informar contato no formato previsto para o caso.",
+      "sourceIds": ["SRC-SUP-03"],
+      "criterionIds": ["ACE-SUP-03"],
+      "selector": "[data-element-id=\"ELM-SUP-PHONE\"]"
+    },
+    {
+      "id": "ELM-SUP-SLOT",
+      "label": "Horário de retirada",
+      "screenId": "SCR-SUP-03",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Escolher uma janela disponível no exercício.",
+      "sourceIds": ["SRC-SUP-03"],
+      "criterionIds": ["ACE-SUP-03"],
+      "selector": "[data-element-id=\"ELM-SUP-SLOT\"]"
+    },
+    {
+      "id": "ELM-SUP-CONTACT-NEXT",
+      "label": "Revisar pedido",
+      "screenId": "SCR-SUP-03",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Conferir os itens e a retirada antes de concluir.",
+      "sourceIds": ["SRC-SUP-03", "SRC-SUP-04"],
+      "criterionIds": ["ACE-SUP-03"],
+      "selector": "[data-element-id=\"ELM-SUP-CONTACT-NEXT\"]"
+    },
+    {
+      "id": "ELM-SUP-REVIEW",
+      "label": "Resumo e edição",
+      "screenId": "SCR-SUP-04",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Ver produtos, total e retirada em conjunto e corrigir erros.",
+      "sourceIds": ["SRC-SUP-02", "SRC-SUP-03", "SRC-SUP-04"],
+      "criterionIds": ["ACE-SUP-02", "ACE-SUP-03"],
+      "selector": "[data-element-id=\"ELM-SUP-REVIEW\"]"
+    },
+    {
+      "id": "ELM-SUP-SUBMIT",
+      "label": "Concluir pedido",
+      "screenId": "SCR-SUP-04",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Confirmar sem duplicidade e recuperar falhas preservando dados.",
+      "sourceIds": ["SRC-SUP-04", "SRC-SUP-05"],
+      "criterionIds": ["ACE-SUP-04", "ACE-SUP-05"],
+      "selector": "[data-element-id=\"ELM-SUP-SUBMIT\"]"
+    },
+    {
+      "id": "ELM-SUP-CONFIRMATION",
+      "label": "Confirmação simulada",
+      "screenId": "SCR-SUP-05",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Explicar resultado e retirada sem prometer compra real.",
+      "sourceIds": ["SRC-SUP-04", "SRC-SUP-05"],
+      "criterionIds": ["ACE-SUP-04", "ACE-SUP-USO"],
+      "selector": "[data-element-id=\"ELM-SUP-CONFIRMATION\"]"
+    },
+    {
+      "id": "ELM-SUP-RESTART",
+      "label": "Nova lista",
+      "screenId": "SCR-SUP-05",
+      "taskIds": ["TAR-SUP-01"],
+      "rationale": "Começar uma nova seleção explicitamente.",
+      "sourceIds": ["SRC-SUP-05"],
+      "criterionIds": ["ACE-SUP-02"],
+      "selector": "[data-element-id=\"ELM-SUP-RESTART\"]"
+    }
+  ],
+  "fields": {
+    "required": ["name", "phone", "slot"],
+    "pickupSlots": ["10h–12h", "14h–16h"]
+  }
+}

@@ -224,3 +224,7 @@ O [plano de validação](plano-de-validacao.md) detalha o piloto, usando um caso
 ## Cobertura atual
 
 Este documento define onde e como avaliar cada projeto. O mapeamento não instala dependências, não implementa adaptadores e não comprova funcionamento conjunto. Os achados e as hipóteses que motivam o plano estão em [achados-e-propostas.md](achados-e-propostas.md).
+
+## Atualização de implementação — v0.2
+
+Parte das propostas foi implementada em dois demonstradores: contratos estruturados, temas separados, painel de rastreabilidade, mudança controlada, testes e registro de evidências. O [relatório da evolução](melhorias-v2.md) detalha o escopo e as [evidências por execução](evidencias/README.md) registram os resultados. Isso não significa que os 20 projetos pesquisados foram integrados: as dependências efetivamente instaladas constam no `package.json`. Comparação independente A/B/C e avaliação com pessoas continuam pendentes.
